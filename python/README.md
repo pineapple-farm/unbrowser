@@ -51,3 +51,7 @@ Full RPC reference, BlockMap shape, challenge detection, profile system, and arc
 ## License
 
 Apache-2.0.
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/protostatis/unbrowser.svg)](https://skill-history.com/protostatis/unbrowser)
